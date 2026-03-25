@@ -22,4 +22,4 @@ I’m interested in software development, coding challenges, and expanding my kn
 
 ✨ *Always learning, always growing.*
 
-If you want, I can make it more professional, add badges, or style it like a top GitHub profile README.
+
