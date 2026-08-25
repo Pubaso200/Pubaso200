@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Asmit Upadhyay
 
-🎓 I'm a 2nd-year B.Tech Engineering student at **VIT Bhopal University**, passionate about technology and continuous learning.
+🎓 I'm a 3rd-year B.Tech Engineering student at **VIT Bhopal University**, passionate about technology and continuous learning.
 💻 I enjoy exploring the world of programming and building my problem-solving skills through code.
 
 ## 🚀 About Me
